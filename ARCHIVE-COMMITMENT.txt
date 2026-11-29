@@ -1,5 +1,5 @@
 GERUSTBEWAARD-ARCHIVE-COMMITMENT v1
-stand: 2026-11-28
-prive-manifest-sha256: 57c183e3f1f1a9cd9462312e129b48df2ade39ec277dcd4398917ed86fa006a1
-prive-manifest-bytes: 261153
-prive-manifest-regels: 1894
+stand: 2026-11-29
+prive-manifest-sha256: af235954c5a8dbdefacec4250ccb130d88398839d3f71afca67f6d85789abd9a
+prive-manifest-bytes: 264510
+prive-manifest-regels: 1919
